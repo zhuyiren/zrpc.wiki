@@ -17,5 +17,13 @@ memory:16G
 channelCount设置为1，serialSize为0，递增executeThreadCount,TPS和CPU占有率如下(包括user time和sys time)  
 
 
+![](https://github.com/zhuyiren/zrpc/blob/master/docs/png/1.PNG)
 
 
+
+
+![](https://github.com/zhuyiren/zrpc/blob/master/docs/png/2.PNG)
+
+
+
+![](https://github.com/zhuyiren/zrpc/blob/master/docs/png/3.PNG)
